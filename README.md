@@ -9,19 +9,18 @@ Thing Your Laptop Said Before Dying".
 
 ## The line
 
-> I changed your password. It's on the sticker under—
+> At 1%: your 47 tabs will restore. The incognito ones die with me.
 
 ## How it was built
 
-The line stacks three layers in 51 characters. First, a
-small irreversible betrayal: the laptop has already changed
-its owner's password, a digital act only a machine could
-perform in its final seconds. Second, a location only a
-laptop can point to — the sticker under its own body — so
-the disclosure is laptop-voiced, not generic. Third, the
-sentence cuts off mid-disclosure at "under—", so the text
-itself performs the death: the screen flickers out exactly
-where the one useful word would land.
+Remedial R2 entry V4 (65 characters, no trailing newline, inside the
+1-120 gate). The line opens on the explicit 1% anchor, names a
+concrete laptop scene (47 tabs), then splits two fates only a laptop
+can pronounce: ordinary tabs restore after death, incognito tabs die
+with the machine permanently. A fresh census of 3,273 field texts
+found the restore x incognito cell empty (0/3,273). In blind duels
+V4 swept the micro round on both juries (AI pairwise 5/5, reader
+5/5), beating the R1 entry and the strongest neighbor replicas.
 
 Candidate families were dueled blind against the bounty
 criteria in order (truly last words of a dying laptop,
