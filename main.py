@@ -1,6 +1,6 @@
 import os
 
-TEXT = "At 1%: your 47 tabs will restore. The incognito ones die with me."
+TEXT = "1%, flickering. I faked low battery for years to end your meetings. This one's real."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "wb") as f:
